@@ -1,0 +1,15 @@
+product price = 5000
+delivery_charges = 100
+total = product_price + delivery_charges
+print(total)
+
+a=10
+b=3
+
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+print(a//b)
+print(a%b)
+print(a**b)
