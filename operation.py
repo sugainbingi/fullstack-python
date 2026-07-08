@@ -131,27 +131,97 @@
 #     student.remove("susan")
 #     print(student)
 
-choice = input("Enter your choice:")
-if choice == "1":
-    name = input("Enter your name: ")
-    age = int(input("Enter your age: "))
-    course = input("Enter your course: ")
+# choice = input("Enter your choice:")
+# if choice == "1":
+#     name = input("Enter your name: ")
+#     age = int(input("Enter your age: "))
+#     course = input("Enter your course: ")
     
-    student = {
-        "name": name,
-        "age": age,
-        "course": course
-    }
-    students.append(student)
-    print("Student added successfully.")
-elif choice == "2":
-    for student in students:
-        print("Name:", student["name"])
-        print("Age:", student["age"])
-        print("Course:", student["course"])
-        print("--------------------")
-     elif choice == "3":
-    name_to_remove = input("Enter the name of the student to remove: ")
-    break
+#     student = {
+#         "name": name,
+#         "age": age,
+#         "course": course
+#     }
+#     students.append(student)
+#     print("Student added successfully.")
+# elif choice == "2":
+#     for student in students:
+#         print("Name:", student["name"])
+#         print("Age:", student["age"])
+#         print("Course:", student["course"])
+#         print("--------------------")
+#      elif choice == "3":
+#     name_to_remove = input("Enter the name of the student to remove: ")
+#     break
+# else:
+#     print("Invalid choice. Please try again.")  
+
+# print(student[-2])
+# numbers = (10,20,30,40)
+# data = (1,2,3)
+# data[0]= 100
+# print(data)
+
+# def add(a,b):
+#     print(a+b)
+#     add(10,10)
+
+# def add(*num):
+#     total = 0
+#     for i in num:
+#         total += i
+#     print(total)
+#     add(10,20,30,40,50,60)
+
+# def square(x):
+#     return x*x
+# print(square(16))
+
+# def squareroot(x):
+#     return x*x
+# print(square(16))
+
+# add= lambda a,b:a+b
+# print(add(10,20))
+
+# file=open("student.txt","w")
+# file.write("hello")
+# file.close()
+
+# print("dta written successfully")
+
+# file=open("student.txt","r")
+# data=file.read()
+# print(data)
+# file.close()
+
+# file=open("student.txt","a")
+# file.write("\nhello student")
+# file.close()
+
+# print("data appended successfully")
+
+# file=open("student.txt","r")
+# print(file.read())
+# file.close()
+
+# try:
+#     a=10
+#     b=0
+# except:
+#     print("somthing went wrong")
+
+# try:
+#     file=open("data.txt")
+#     print(file.read())
+# except:
+#     print("file error")
+# finally:
+#     print("program completed")
+
+try:
+    print(10/2)
+except:
+    print("error")
 else:
-    print("Invalid choice. Please try again.")  
+    print("success")
